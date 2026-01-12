@@ -1,0 +1,339 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+
+.f-nav{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    background-color: rgb(250, 126, 188);
+    height: 60px;
+    align-items: center;
+    color: white;
+}
+
+.feature{
+    display: flex;
+}
+
+.feature .app{
+    display: flex;
+    margin-inline: 22px;
+    font-weight: 600;
+}
+
+.feature .app i{
+    margin-right: 8px;
+}
+
+.feature .app:hover{
+    color: black;
+    cursor: pointer;
+}
+
+.sec-nav{
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;  
+}
+
+.sec-nav .tags{
+    width: 65%;
+}
+.sec-nav .tags a{
+    margin-inline: 20px;
+    font-weight: 600;
+}
+
+.sec-nav .tags a:hover{
+    color:hotpink;
+    cursor: pointer;
+}
+
+.sec-nav .inputs input{
+    width: 220px;
+    background-color: #f4f4f4;
+    border: none;
+    text-align: center;
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+.sec-nav .inputs button{
+    margin-inline: 22px;
+    width: 80px;
+    padding: 10px;
+    border: none;
+    background-color: #E80071;
+    border-radius: 8px;
+    color: white;    
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.items{
+    border-top: 1px solid #f4f4f4;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.items a{
+    margin-inline: 15px;
+    color: rgba(3, 2, 26, 0.6);
+    font-size: 14px;
+    padding: 14px 0px 13px;
+}
+.items a:hover{
+    color: hotpink;
+    cursor: pointer;
+}
+
+.items button{
+    height: 20px;
+    width: 80px;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    background-color: #E80071;
+}
+
+.main-img{
+    width: 100%;
+}
+
+.pink h2{
+    text-align: center;
+    padding: 5px 0px 5px;
+}
+
+.pink img{
+    width: 100%;
+}
+
+.card{
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+}
+
+.card img{
+    margin: 22px;
+    width: 50%;
+}
+
+.brand h2{ 
+    text-align: center;
+    padding: 5px 0px 5px;
+}
+
+.topbrd{
+    display: flex;
+    justify-content: space-around;
+}
+
+.topbrd img{
+    margin: 15px;
+    width: 50%;
+}
+
+.only-nykaa h2{
+    text-align: center;
+    padding: 5px 0px 5px;
+}
+
+.only{
+    display: flex;
+    justify-content: space-around;
+}
+
+.only img{
+    margin: 15px;
+    width: 50%;
+}
+
+.makeup{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.makeup img{
+    height: 400px;
+    width: 23%;
+    padding: 20px 0px 15px;
+    margin-top: 15px;
+    border: 1px solid #f4f4f4;
+}
+
+.special h2{
+    text-align: center;
+    padding: 15px;
+}
+
+.special .curation{
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+}
+
+.curation img{
+    margin: 15px;
+    width: 45%;
+}
+
+.beauty h2{
+    text-align: center;
+    padding: 15px;
+}
+
+.beauty .advice{
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+}
+
+.advice img{
+    margin: 15px;
+    width: 50%;
+}
+
+footer{
+    margin-top: 5px;
+}
+
+.up-footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: #3a4047;
+    color: white;
+}
+
+.up-footer .emailbox .inbox1{
+    display: flex;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.up-footer .emailbox .inbox1 i{
+    margin-right: 5px;
+}
+
+.up-footer .emailbox .inbox2 input{
+    border: none;
+    height: 25px;
+    color: #3a4047;
+    padding: 2px;
+}
+
+.up-footer .emailbox .inbox2 button{
+    border: 1.5px solid white;
+    border-radius: 3px;
+    height: 30px;
+    width: 45px;
+    text-align: center;
+    background-color: #3a4047;
+    color: white;
+}
+
+.up-footer .emailbox .inbox2 button:hover{
+    cursor: pointer;
+}
+
+.up-footer .mobileapp{
+    margin: 70px 0px 20px;
+}
+
+.up-footer .mobileapp .experience{
+    font-size:14px;
+    display: flex;
+} 
+
+.up-footer .mobileapp .experience i{
+    margin-right: 5px;
+}
+
+.up-footer .mobileapp .app{
+    display: flex;
+    justify-content: center;
+}
+
+.up-footer .mobileapp .app img{
+    height: 100px;
+    width: 100px;
+}
+
+.up-footer .mobileapp .app .appstore{
+    mix-blend-mode: color-burn; 
+}
+
+.up-footer .mobileapp .app img:hover{
+    cursor: pointer;
+}
+.up-footer .phone{
+    font-size: 14px;
+    display: flex;
+}
+
+.up-footer .phone i{
+    margin-right: 5px;
+}
+
+.footer{
+    background-color: rgb(140, 141, 148);
+    color: white;
+    height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.footer ul{
+    margin-top: 20px;
+}
+
+.footer ul h3{
+    font-size: 0.9rem;
+}
+
+.footer ul a{
+    display: block;
+    font-size: 0.8rem;
+    margin-top: 15px;
+    color: white;
+}
+
+.footer-logo{
+    border-top: 0.5px solid #3a4047;
+    height: 70px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+
+.footer-page{
+    background-color: #E80071;
+    color: white;
+    height: 80px;
+    font-size: 0.7rem;
+    text-align: center;
+}
+
+.pages{
+    padding-top: 25px;
+    padding-bottom: 16px;
+}
+
+.copyright{
+    padding-top: 5px;
+
+}
